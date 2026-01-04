@@ -1,0 +1,10 @@
+agno==2.3.21
+elevenlabs==2.27.0
+streamlit==1.52.2
+openai
+google-generativeai
+anthropic
+firecrawl-py
+python-dotenv
+requests
+pydantic
