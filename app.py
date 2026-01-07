@@ -20,7 +20,7 @@ st.sidebar.header("🤖 AI Model Config")
 #Select Model Provider
 provider = st.sidebar.selectbox(
     "Select AI Provider",
-    ["OpenAI (GPT-4o)", "Google (Gemini 1.5 Pro)", "Anthropic (Claude 3.5 Sonnet)"]
+    ["OpenAI (GPT-4o)", "Google (Gemini 2.5 Flash-Lite)", "Anthropic (Claude 3.5 Sonnet)"]
 )
 
 # API Keys (Runtime Input)
@@ -102,7 +102,7 @@ if st.button("🎙️ Generate Podcast", disabled=not all([api_key, elevenlabs_k
                     
                 elif "Google" in provider:
                     os.environ["GOOGLE_API_KEY"] = api_key
-                    selected_model = Gemini(id="gemini-1.5-pro-latest")
+                    selected_model = Gemini(id="gemini-2.5-flash-lite")
                     
                 elif "Anthropic" in provider:
                     os.environ["ANTHROPIC_API_KEY"] = api_key
